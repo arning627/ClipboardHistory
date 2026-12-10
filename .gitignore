@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# 构建 / 打包产物
+build/
+dist/
+.build/
+
+# 生成的图标（make_icon.sh 会重新生成）
+AppIcon.icns
